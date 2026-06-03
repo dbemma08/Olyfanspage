@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Points Leaderboard</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background-color: #111;
+            color: white;
+            padding: 20px;
+        }
+
+        .container {
+            display: flex;
+            gap: 20px;
+            max-width: 900px;
+        }
+
+        .leaderboard {
+            flex: 1;
+        }
+
+        .header-row {
+            display: grid;
+            grid-template-columns: 1fr 150px;
+            font-size: 24px;
+            font-weight: bold;
+            border-bottom: 2px solid white;
+            padding-bottom: 10px;
+            margin-bottom: 15px;
+        }
+
+        .player-row {
+            display: grid;
+            grid-template-columns: 1fr 150px;
+            padding: 12px 0;
+            border-bottom: 1px solid #444;
+            font-size: 18px;
+        }
+
+        .prizes {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            width: 300px;
+            background: #1f1f1f;
+            border: 2px solid white;
+            border-radius: 10px;
+            padding: 15px;
+        }
+
+        .prizes h2 {
+            margin-bottom: 10px;
+            text-align: center;
+        }
+
+        .prize-item {
+            margin-bottom: 12px;
+        }
+
+        .points {
+            color: gold;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="prizes">
+        <h2>Prizes</h2>
+
+        <div class="prize-item">
+            <span class="points">10,000 Points</span><br>
+            Replace a Game
+        </div>
+
+        <div class="prize-item">
+            <span class="points">50,000 Points</span><br>
+            Business / Company Shoutout
+        </div>
+
+        <div class="prize-item">
+            <span class="points">100,000 Points</span><br>
+            Fun Picture (18+)
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="leaderboard">
+
+            <div class="header-row">
+                <div>Name</div>
+                <div>Points</div>
+            </div>
+
+            <div class="player-row">
+                <div>SANJEEV</div>
+                <div>0</div>
+            </div>
+
+            <div class="player-row">
+                <div>Rylee</div>
+                <div>0</div>
+            </div>
+
+            <div class="player-row">
+                <div>QUIN</div>
+                <div>0</div>
+            </div>
+
+            <div class="player-row">
+                <div>MARTY</div>
+                <div>0</div>
+            </div>
+
+            <div class="player-row">
+                <div>NIK_100</div>
+                <div>0</div>
+            </div>
+
+            <div class="player-row">
+                <div>Shawn lloyd</div>
+                <div>0</div>
+            </div>
+
+            <div class="player-row">
+                <div>Luckylipa</div>
+                <div>0</div>
+            </div>
+
+            <div class="player-row">
+                <div>Amina</div>
+                <div>0</div>
+            </div>
+            <div class="player-row">
+                <div>OCHUKO499</div>
+                <div>0</div>
+            </div>
+            <div class="player-row">
+                <div>URGURLKK </div>
+                <div>0</div>
+            </div>
+            <div class="player-row">
+                <div>Tealberry</div>
+                <div>0</div>
+            </div>
+            <div class="player-row">
+                <div>Eric</div>
+                <div>0</div>
+            </div>
+            <div class="player-row">
+                <div>DeanBemma</div>
+                <div>0</div>
+            </div>
+            <div class="player-row">
+                <div>...Bibek</div>
+                <div>0</div>
+            </div>
+            <div class="player-row">
+                <div>Erin</div>
+                <div>0</div>
+            </div>
+            <div class="player-row">
+                <div>R.A.castillo</div>
+                <div>0</div>
+            </div>
+            <div class="player-row">
+                <div>Reese</div>
+                <div>0</div>
+            </div>
+            <div class="player-row">
+                <div>EMIL</div>
+                <div>0</div>
+            </div>
+            <div class="player-row">
+                <div>Dropshipping</div>
+                <div>0</div>
+            </div>
+            <div class="player-row">
+                <div>Mike</div>
+                <div>0</div>
+            </div>
+
+        </div>
+    </div>
+
+</body>
+</html>
